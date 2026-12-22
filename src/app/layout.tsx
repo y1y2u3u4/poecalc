@@ -1,25 +1,29 @@
 import type { Metadata } from "next";
-import { Cinzel, Crimson_Text, Fira_Code } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
-const cinzel = Cinzel({
+const cinzel = localFont({
   variable: "--font-heading",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  src: "./fonts/cinzel/Cinzel.ttf",
+  weight: "400 700",
 });
 
-const crimsonText = Crimson_Text({
+const crimsonText = localFont({
   variable: "--font-body",
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
+  src: [
+    { path: "./fonts/crimsontext/CrimsonText-Regular.ttf", weight: "400" },
+    { path: "./fonts/crimsontext/CrimsonText-SemiBold.ttf", weight: "600" },
+    { path: "./fonts/crimsontext/CrimsonText-Bold.ttf", weight: "700" },
+  ],
 });
 
-const firaCode = Fira_Code({
+const firaCode = localFont({
   variable: "--font-mono",
-  subsets: ["latin"],
-  weight: ["400", "500"],
+  src: "./fonts/firacode/FiraCode.ttf",
+  weight: "400 500",
+  preload: false,
 });
 
 export const metadata: Metadata = {

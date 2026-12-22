@@ -343,6 +343,11 @@ export default function ChromaticOrbRecipePage() {
           </div>
         </section>
 
+        <p className="mt-4 text-sm text-poe-text-dim">
+          Planning affixes too? Compare reroll costs in the{" "}
+          <Link className="poe-link" href="/poe-crafting-solver">PoE Crafting Solver</Link>.
+        </p>
+
         {/* Section 4: FAQ */}
         <section className="mt-8 space-y-8">
           <div className="poe-frame animate-fade-in">

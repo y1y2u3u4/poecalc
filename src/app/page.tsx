@@ -284,6 +284,33 @@ export default function HomePage() {
               </div>
             </Link>
 
+            {/* PoE Crafting Solver */}
+            <Link
+              href="/poe-crafting-solver"
+              className="group poe-frame hover:border-poe-gold/40 transition-all duration-300 relative animate-fade-in-delay-2"
+            >
+              <div className="poe-frame-header flex items-center gap-4">
+                <JewelIcon />
+                <div>
+                  <h2 className="font-[family-name:var(--font-heading)] text-poe-gold-light text-[15px] tracking-wide group-hover:text-poe-gold-bright transition-colors">
+                    PoE Crafting Solver
+                  </h2>
+                  <p className="text-poe-text-dim text-xs mt-0.5">
+                    Affix Odds &amp; Expected Cost
+                  </p>
+                </div>
+              </div>
+              <div className="poe-frame-body">
+                <p className="text-poe-text-dim text-sm leading-relaxed mb-4">
+                  Compare affix odds and expected chaos costs for your base,
+                  item level and target tiers.
+                </p>
+                <span className="text-poe-gold text-xs font-[family-name:var(--font-heading)] tracking-widest uppercase group-hover:tracking-[4px] transition-all">
+                  Open Calculator
+                </span>
+              </div>
+            </Link>
+
             {/* Timeless Jewel */}
             <Link
               href="/timeless-jewel-calculator"

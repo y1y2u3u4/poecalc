@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import VoriciCalculator from "@/components/VoriciCalculator";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -52,6 +53,11 @@ export default function VoriciCalculatorPage() {
       </div>
 
       <VoriciCalculator />
+
+      <p className="mt-4 text-sm text-poe-text-dim">
+        Planning affixes too? Compare reroll costs in the{" "}
+        <Link className="poe-link" href="/poe-crafting-solver">PoE Crafting Solver</Link>.
+      </p>
 
       {/* SEO Content: PoE Color Calculator Guide */}
       <section className="mt-12 space-y-8">

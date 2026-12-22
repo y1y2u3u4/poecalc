@@ -20,6 +20,11 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2">
               <li>
+                <Link href="/poe-crafting-solver" className="poe-link text-sm">
+                  PoE Crafting Solver
+                </Link>
+              </li>
+              <li>
                 <Link href="/vorici-calculator" className="poe-link text-sm">
                   Vorici Chromatic Calculator
                 </Link>
