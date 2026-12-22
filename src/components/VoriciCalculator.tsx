@@ -53,9 +53,10 @@ export default function VoriciCalculator() {
     });
   };
 
-  const activeColors = desiredColors
-    .slice(0, numSockets)
-    .filter((c): c is SocketColor => c !== null);
+  const activeColors = useMemo(
+    () => desiredColors.slice(0, numSockets).filter((c): c is SocketColor => c !== null),
+    [desiredColors, numSockets],
+  );
 
   const allSocketsSet = activeColors.length === numSockets;
 
@@ -68,8 +69,7 @@ export default function VoriciCalculator() {
       intReq,
       desiredColors: activeColors,
     });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [numSockets, strReq, dexReq, intReq, allSocketsSet, activeColors.join(",")]);
+  }, [numSockets, strReq, dexReq, intReq, allSocketsSet, activeColors]);
 
   return (
     <div className="space-y-6">

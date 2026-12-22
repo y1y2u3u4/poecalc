@@ -3,6 +3,7 @@
 > Free Path of Exile calculators. All calculations run in the browser, no login.
 
 ## Tools
+- [PoE Crafting Solver](https://poecalc.tools/poe-crafting-solver): compare PoE 1 affix odds and expected chaos costs by base, item level and tier.
 - [Vorici Chromatic Calculator](https://poecalc.tools/vorici-calculator): cheapest Vorici bench craft or chromatic orb count for target socket colours.
 - [PoE Timeless Jewel Calculator](https://poecalc.tools/timeless-jewel-calculator): validates Glorious Vanity, Lethal Pride, Brutal Restraint, Militant Faith, Elegant Hubris and Heroic Tragedy seeds, lists conqueror keystones and seed ranges, and builds an exact-seed pathofexile.com trade search.
 - [PoE Color Calculator](https://poecalc.tools/poe-color-calculator): socket colour odds.
